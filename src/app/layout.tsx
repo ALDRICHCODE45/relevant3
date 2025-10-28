@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Threads from "@/components/Threads";
+import Navbar04Page from "@/components/navbar-04/navbar-04";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,7 +29,16 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <Navbar04Page />
+        <div className="relative z-10 pt-28">{children}</div>
+        <div className="threads-fixed">
+          <Threads
+            color={[0.85, 0.85, 0.9]}
+            amplitude={1}
+            distance={0}
+            enableMouseInteraction={false}
+          />
+        </div>
       </body>
     </html>
   );
