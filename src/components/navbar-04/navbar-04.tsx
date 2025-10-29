@@ -16,11 +16,11 @@ const Navbar04Page = () => {
           <div className="flex items-center gap-3">
             <Button
               variant="outline"
-              className="hidden sm:inline-flex rounded-full"
+              className="hidden md:inline-flex rounded-full"
             >
               Iniciar Sesión
             </Button>
-            <Button className="rounded-full">Buscar Talento</Button>
+            <Button className="hidden md:inline-flex rounded-full">Buscar Talento</Button>
 
             {/* Mobile Menu */}
             <div className="md:hidden">

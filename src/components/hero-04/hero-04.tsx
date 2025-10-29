@@ -6,7 +6,7 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <div className="min-h-[70vh] h-[70vh] flex items-center justify-center overflow-hidden">
+    <div className="min-h-[70vh] lg:h-[70vh] flex items-center justify-center overflow-hidden">
       <div className="max-w-(--breakpoint-xl) w-full mx-auto grid lg:grid-cols-2 gap-12 px-6 lg:py-0">
         <div className="my-auto">
           <Badge
